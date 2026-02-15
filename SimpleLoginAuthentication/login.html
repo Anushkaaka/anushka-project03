@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Authentication System</title>
+    <link rel="stylesheet" href="Login.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Authentication System</h2>
+
+    <!-- Register Section -->
+    <div class="box">
+        <h3>Register</h3>
+        <input type="text" id="regUser" placeholder="Enter Username">
+        <input type="password" id="regPass" placeholder="Enter Password">
+        <button onclick="register()">Register</button>
+    </div>
+
+    <!-- Login Section -->
+    <div class="box">
+        <h3>Login</h3>
+        <input type="text" id="loginUser" placeholder="Enter Username">
+        <input type="password" id="loginPass" placeholder="Enter Password">
+        <button onclick="login()">Login</button>
+    </div>
+
+    <!-- Secured Page -->
+    <div id="secured">
+        <h3>✅ Welcome! You are logged in.</h3>
+        <button onclick="logout()">Logout</button>
+    </div>
+
+</div>
+
+<script src="Login.js"></script>
+</body>
+</html>
